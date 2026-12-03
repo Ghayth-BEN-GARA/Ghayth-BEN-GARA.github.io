@@ -9290,15 +9290,43 @@ textarea.form-control {
   text-transform: uppercase;
   letter-spacing: .1em; }
 
-.block-20 {
+/*.block-20 {
   overflow: hidden;
   background-size: cover;
+  background-position: center;
   background-repeat: no-repeat;
-  background-position: center center;
   position: relative;
   display: block;
-  width: 100%;
-  height: 300px; }
+  height: 360px; }*/
+
+  .block-20 {
+    overflow: hidden;
+    background-size: 75% auto;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    display: block;
+    height: 360px;
+    border-radius: 12px;
+    transition: background-size 0.4s ease;
+}
+
+/* Image hover effect */
+.block-20:hover {
+    background-size: 90% auto;
+}
+
+/* Optional dark overlay */
+.block-20::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transition: opacity 0.3s ease;
+}
+
+.block-20:hover::before {
+    opacity: 0.6;
+}
 
 .blog-entry {
   position: relative; }
@@ -9680,3 +9708,6 @@ textarea.form-control {
   100% {
     stroke-dasharray: 89, 200;
     stroke-dashoffset: -136px; } }
+    
+
+ 
